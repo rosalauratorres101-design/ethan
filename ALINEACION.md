@@ -123,3 +123,25 @@ Nota: en ciencias y estudios sociales de Texas se indica el grado y el tema en l
 | Geometría: ángulos del triángulo | geometria | 7.G.5, 8.G.5 | 7.11C, 8.8D | Matemática 7º |
 | Geometría: área del triángulo y del círculo | geometria | 6.G.1, 7.G.4 | 6.8D, 7.9B | Matemática 7º |
 | Geometría: teorema de Pitágoras | geometria | 8.G.7 | 8.7C | Matemática 8º |
+
+## 9.º a 12.º grado (secundaria)
+
+| Lección | Materia | EE. UU. (Common Core / NGSS) | Texas (TEKS) | Chile |
+|---|---|---|---|---|
+| Álgebra I: factorizar trinomios | algebra | A-SSE.2 | Álgebra I: factorización de trinomios | Educación Media: álgebra |
+| Álgebra I: funciones cuadráticas | algebra | F-IF.7a, A-REI.4 | Álgebra I: funciones cuadráticas | Educación Media: álgebra |
+| Álgebra II: crecimiento y decrecimiento exponencial | algebra | F-LE.1, F-LE.2 | Álgebra II: funciones exponenciales | Educación Media: álgebra |
+| Geometría: razones trigonométricas | geometria | G-SRT.6, G-SRT.8 | Geometría: razones trigonométricas | Educación Media: geometría |
+| Escritura: el ensayo argumentativo | escritura | W.9-10.1 | ELAR 9.º–10.º: escritura argumentativa | Lengua y Literatura: escritura |
+| Lectura: tono y punto de vista | lectura | RL.9-10.4 | ELAR 9.º–10.º: tono y punto de vista | Lengua y Literatura: lectura |
+| Vocabulario académico por contexto | vocabulario | L.9-10.4 | ELAR 9.º–10.º: vocabulario académico | Lengua y Literatura: vocabulario |
+| Comparar dos textos argumentativos | comparar | RI.9-10.9 | ELAR 9.º–10.º: comparar textos | Lengua y Literatura: lectura |
+| Escucha: un podcast estudiantil | escuchar | SL.9-10.2 | ELAR 9.º–10.º: escuchar | Lengua y Literatura: comunicación oral |
+| Da un discurso persuasivo corto | hablar | SL.9-10.4 | ELAR 9.º–10.º: hablar en público | Lengua y Literatura: comunicación oral |
+| Biología: ADN y herencia | biologia | NGSS HS-LS3-1, HS-LS3-3 | TEKS Biología: herencia y cuadros de Punnett | Ciencias Naturales: biología |
+| Física: velocidad y aceleración | ciencias | NGSS HS-PS2-1 | TEKS Física: movimiento y velocidad | Ciencias Naturales: física |
+| Química: moles y estequiometría básica | ciencias | HS-PS1-7 | TEKS Química: el mol y estequiometría | Ciencias Naturales: química |
+| Civismo: las tres ramas del gobierno | cultura | C3 Framework: Cívica D2.Civ | TEKS Estudios Sociales: gobierno de EE. UU. | Historia y Cívica |
+| Economía: oferta y demanda | cultura | C3 Framework: Economía D2.Eco | TEKS Estudios Sociales: economía | Historia y Economía |
+| Historia: la Constitución y la Carta de Derechos | cultura | C3 Framework: Historia D2.His | TEKS Estudios Sociales: Constitución y Carta de Derechos | Historia de EE. UU. |
+| Ortografía: b/v, c/s/z, g/j | gramatica | L.9-10.2 | SLAR 9.º–10.º: ortografía | Lengua y Literatura: ortografía |

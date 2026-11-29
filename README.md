@@ -1,14 +1,14 @@
 # Ethan · Aprende y Juega
 
-App bilingüe (español e inglés) para aprender jugando, de PreK a 8.º grado.
+App bilingüe (español e inglés) para aprender jugando, de PreK a 12.º grado.
 Creada por **Rosa Laura Torres**, maestra de español en Austin, Texas.
 
-*Bilingual (Spanish/English) learning app for PreK through 8th grade. English summary at the bottom.*
+*Bilingual (Spanish/English) learning app for PreK through 12th grade. English summary at the bottom.*
 
 ## Qué tiene
 
-- **4 niveles:** PreK–Kínder, 1.º–2.º, 3.º–5.º y 6.º–8.º.
-- **94 lecciones en 14 materias:** lectura, gramática, vocabulario, matemáticas, álgebra, geometría, escuchar, hablar, escritura, comparar lecturas, cultura, ciencias, biología y geografía. Cada nivel tiene un botón para filtrar por materia.
+- **5 niveles:** PreK–Kínder, 1.º–2.º, 3.º–5.º, 6.º–8.º y 9.º–12.º.
+- **111 lecciones en 14 materias:** lectura, gramática, vocabulario, matemáticas, álgebra, geometría, escuchar, hablar, escritura, comparar lecturas, cultura, ciencias, biología y geografía. En el nivel de 9.º a 12.º se agregan álgebra I/II (factorización, funciones cuadráticas, crecimiento exponencial), geometría (trigonometría básica), ensayo argumentativo, tono y punto de vista, biología (ADN y herencia), física (velocidad y aceleración), química (moles), ortografía (b/v, c/s/z, g/j) y cívica/historia (las tres ramas del gobierno, la Constitución). Cada nivel tiene un botón para filtrar por materia.
 - **Alineada a los estándares:** cada lección está revisada contra Common Core y NGSS (Washington y la mayoría de los estados), los TEKS de Texas y las Bases Curriculares de Chile. La lista completa está en [ALINEACION.md](ALINEACION.md) y dentro de la app, en *Para padres y maestros › Estándares*.
 - **La práctica sube de nivel sola:** empieza con lo que piden todos los programas y avanza conforme el niño acierta (por ejemplo, sumas de dos dígitos y luego de tres).
 - **Diferenciación en tres niveles:** en *Para padres y maestros* se elige Simplificado (dos opciones por pregunta, lectura en voz alta, explicación corta), Estándar o Avanzado (más difícil y con retos del siguiente nivel).
@@ -77,7 +77,7 @@ Para que el micrófono funcione, la app tiene que estar abierta desde su enlace 
 
 ## English summary
 
-Ethan is a bilingual Spanish/English learning app for PreK–8. It has 94 lessons across 14 subjects (reading, grammar, vocabulary, math, algebra, geometry, listening, speaking, writing, text comparison, culture, science, biology and geography), each with instructions, an explanation, examples and endless practice. Exercise types include multiple choice, audio questions, dictation, word ordering, typed answers with accent feedback, speaking practice and free writing with a checklist. Each lesson's owl grows as the child improves, and there are hints, a grade challenge and a progress page. Families choose their country (United States, Puerto Rico or any of the 20 Spanish-speaking countries): the app adapts example cities, the hemisphere question, adds vosotros/vos notes where they're used, and prefers a device voice with that country's accent. Every lesson is aligned to Common Core/NGSS, Texas TEKS and Chile's national curriculum (see [ALINEACION.md](ALINEACION.md)); practice difficulty rises automatically, and free writing includes an offline, rule-based checker (no AI). An adult can record every phrase in the built-in recording studio so children hear a real human voice. The app collects no personal data, has no accounts, ads or outside links, and works offline. See [PRIVACY.md](PRIVACY.md).
+Ethan is a bilingual Spanish/English learning app for PreK–12. It has 111 lessons across 14 subjects (reading, grammar, vocabulary, math, algebra, geometry, listening, speaking, writing, text comparison, culture, science, biology and geography), each with instructions, an explanation, examples and endless practice. Exercise types include multiple choice, audio questions, dictation, word ordering, typed answers with accent feedback, speaking practice and free writing with a checklist. Each lesson's owl grows as the child improves, and there are hints, a grade challenge and a progress page. Families choose their country (United States, Puerto Rico or any of the 20 Spanish-speaking countries): the app adapts example cities, the hemisphere question, adds vosotros/vos notes where they're used, and prefers a device voice with that country's accent. Every lesson is aligned to Common Core/NGSS, Texas TEKS and Chile's national curriculum (see [ALINEACION.md](ALINEACION.md)); practice difficulty rises automatically, and free writing includes an offline, rule-based checker (no AI). An adult can record every phrase in the built-in recording studio so children hear a real human voice. The app collects no personal data, has no accounts, ads or outside links, and works offline. See [PRIVACY.md](PRIVACY.md).
 
 All content, characters, names and design are original. Ethan is not affiliated with any other educational platform.
 
@@ -90,7 +90,7 @@ To publish: create a public repo, upload all files, then turn on **Settings › 
 
 **Live page:** https://rosalauratorres101-design.github.io/ethan/maestros.html
 
-Ethan is a free bilingual (Spanish/English) PreK–8 learning app for children. The children's app (`index.html`) has **no AI and makes no network calls**. Its Content Security Policy blocks every external connection.
+Ethan is a free bilingual (Spanish/English) PreK–12 learning app for children. The children's app (`index.html`) has **no AI and makes no network calls**. Its Content Security Policy blocks every external connection.
 
 **Ethan for Teachers** (`maestros.html`) is a separate page for adults only. It uses **Firebase AI Logic hybrid inference** to help teachers adapt Ethan's lessons for their own class:
 
